@@ -20,8 +20,8 @@ La página aplica principios de diseño responsive mediante el uso de media quer
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: 
-Deploy: 
+Repositorio en GitHub: https://github.com/DulceMariaMartinezVazquez/Ejercicio-2-Simple-Article-Listing
+Deploy: https://dulcemariamartinezvazquez.github.io/Ejercicio-2-Simple-Article-Listing/
 ---
 
 ## 📝 Reflexión
